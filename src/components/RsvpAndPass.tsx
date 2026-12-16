@@ -54,7 +54,7 @@ function formatWaTextForEntry(
   hasValidSheet: boolean,
 ): string {
   const statusText =
-    entry.status === 'hadir' ? 'InsyaAllah Hadir' : 'Berhalangan Hadir';
+    entry.status === 'hadir' ? 'Hadir' : 'Berhalangan Hadir';
   return [
     '*UNDANGAN RESMI & KARTU PESERTA*',
     '*MUSWIL MHKI JAWA BARAT 2026*',
@@ -383,7 +383,7 @@ export function RsvpAndPass({
                     : 'border border-brand-light bg-white text-ink hover:bg-brand-tint'
                 }`}
               >
-                InsyaAllah Hadir
+                Hadir
               </button>
               <button
                 type="button"

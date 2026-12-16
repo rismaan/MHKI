@@ -32,9 +32,9 @@ import {
 const FLYER_IMAGE_PATH = '/assets/aistudio/Flyer_Muswil_Jawa_Barat.jpg__2__44857e62.jpeg';
 
 const DEFAULT_GUEST: GuestInfo = {
-  name: 'Bapak/Ibu Anggota & Tamu Undangan',
+  name: 'Ketua Cabang MHKI Kabupaten / Kota Se Jawa Barat',
   role: 'Pengurus & Anggota MHKI Wilayah Jawa Barat',
-  category: 'Anggota MHKI',
+  category: 'Ketua Cabang MHKI',
 };
 
 const GOOGLE_MAPS_URL =

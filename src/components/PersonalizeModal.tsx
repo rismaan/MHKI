@@ -49,7 +49,7 @@ export function PersonalizeModal({open, onClose, guest, onApply}: PersonalizeMod
 
   const buildShareUrl = () => {
     const url = new URL(window.location.href);
-    url.searchParams.set('to', name.trim() || 'Bapak/Ibu Anggota & Tamu Undangan');
+    url.searchParams.set('to', name.trim() || 'Ketua Cabang MHKI Kabupaten / Kota Se Jawa Barat');
     if (role.trim()) {
       url.searchParams.set('role', role.trim());
     } else {
@@ -62,7 +62,7 @@ export function PersonalizeModal({open, onClose, guest, onApply}: PersonalizeMod
   const handleSave = (e: React.FormEvent) => {
     e.preventDefault();
     const cleaned: GuestInfo = {
-      name: name.trim() || 'Bapak/Ibu Anggota & Tamu Undangan',
+      name: name.trim() || 'Ketua Cabang MHKI Kabupaten / Kota Se Jawa Barat',
       role: role.trim() || 'Pengurus & Anggota MHKI Wilayah Jawa Barat',
       category,
     };
