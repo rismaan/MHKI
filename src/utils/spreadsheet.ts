@@ -121,6 +121,13 @@ export async function pushEntryToWebhook(
         Status: entry.status === 'hadir' ? 'Hadir' : 'Berhalangan',
         Kode: entry.ticketCode,
         Waktu: entry.confirmedAt,
+        attendeeName: entry.nama,
+        branch: entry.asalCabang,
+        position: entry.jabatan,
+        phone: entry.noHandphone,
+        status: entry.status,
+        ticketCode: entry.ticketCode,
+        confirmedAt: entry.confirmedAt,
       }),
     });
     return {ok: true, message: 'Data terkirim ke Google Spreadsheet.'};
